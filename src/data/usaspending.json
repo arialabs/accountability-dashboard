@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-23T22:05:16.663Z",
+    "generated_at": "2026-11-30T23:28:24.483Z",
     "source": "usaspending.gov",
     "fiscal_year_start": 2024,
     "fiscal_year_end": 2026,
@@ -17,24 +17,24 @@
       "budget_totals_by_fiscal_year": [
         {
           "fiscal_year": 2024,
-          "total_obligations": 14917396991.18,
+          "total_obligations": 14917377709.68,
           "total_outlays": 0,
           "total_budget_authority": 0,
           "yoy_change_pct": null
         },
         {
           "fiscal_year": 2025,
-          "total_obligations": 11101878865.900002,
+          "total_obligations": 11109615041.8,
           "total_outlays": 0,
           "total_budget_authority": 0,
-          "yoy_change_pct": -25.58
+          "yoy_change_pct": -25.53
         },
         {
           "fiscal_year": 2026,
-          "total_obligations": 18267806485.59,
+          "total_obligations": 18266863031.879997,
           "total_outlays": 0,
           "total_budget_authority": 0,
-          "yoy_change_pct": 64.55
+          "yoy_change_pct": 64.42
         }
       ],
       "program_funding_changes": [
@@ -49,10 +49,10 @@
         {
           "program_name": "Global Health Programs, State",
           "fiscal_year": 2026,
-          "current_amount": 2403604099.6,
+          "current_amount": 2403596159.92,
           "previous_amount": 45434053.49,
-          "change_amount": 2358170046.11,
-          "change_pct": 5190.31
+          "change_amount": 2358162106.4300003,
+          "change_pct": 5190.3
         },
         {
           "program_name": "International Disaster Assistance, Funds Appropriated to the President, US Agency for International Development",
@@ -89,18 +89,10 @@
         {
           "program_name": "Economic Support Fund, Funds Appropriated to the President",
           "fiscal_year": 2026,
-          "current_amount": 495678049.82,
-          "previous_amount": 203063111.26,
-          "change_amount": 292614938.56,
-          "change_pct": 144.1
-        },
-        {
-          "program_name": "Assistance for Europe, Eurasia, and Central Asia, Funds Appropriated to the President, US Agency for International Development",
-          "fiscal_year": 2026,
-          "current_amount": 416094751.44,
-          "previous_amount": 196993029.77,
-          "change_amount": 219101721.67,
-          "change_pct": 111.22
+          "current_amount": 495681667.47,
+          "previous_amount": 203280646.54,
+          "change_amount": 292401020.93000007,
+          "change_pct": 143.84
         },
         {
           "program_name": "National Security Investment Programs, State",
@@ -111,12 +103,20 @@
           "change_pct": 2543.35
         },
         {
+          "program_name": "Assistance for Europe, Eurasia, and Central Asia, Funds Appropriated to the President, US Agency for International Development",
+          "fiscal_year": 2026,
+          "current_amount": 412023150.81,
+          "previous_amount": 196993029.77,
+          "change_amount": 215030121.04,
+          "change_pct": 109.16
+        },
+        {
           "program_name": "Educational and Cultural Exchange Programs, State",
           "fiscal_year": 2026,
-          "current_amount": 926450661.05,
-          "previous_amount": 738228532.84,
-          "change_amount": 188222128.20999992,
-          "change_pct": 25.5
+          "current_amount": 926529371.16,
+          "previous_amount": 738185018.52,
+          "change_amount": 188344352.64,
+          "change_pct": 25.51
         },
         {
           "program_name": "Development Assistance, Agency for International Development, Funds Appropriated to the President",
@@ -129,18 +129,10 @@
         {
           "program_name": "Office of the Inspector General, State",
           "fiscal_year": 2026,
-          "current_amount": 504370148.27,
+          "current_amount": 504333478.95,
           "previous_amount": 363066515.71,
-          "change_amount": 141303632.56,
-          "change_pct": 38.92
-        },
-        {
-          "program_name": "International Narcotics Control and Law Enforcement, International Security Assistance, State",
-          "fiscal_year": 2026,
-          "current_amount": 798695929.9,
-          "previous_amount": 675702344.19,
-          "change_amount": 122993585.70999992,
-          "change_pct": 18.2
+          "change_amount": 141266963.24,
+          "change_pct": 38.91
         },
         {
           "program_name": "H-1B and L Fraud Prevention and Detection Account, State",
@@ -151,20 +143,28 @@
           "change_pct": -35.06
         },
         {
+          "program_name": "International Narcotics Control and Law Enforcement, International Security Assistance, State",
+          "fiscal_year": 2026,
+          "current_amount": 801965205.83,
+          "previous_amount": 683129860.76,
+          "change_amount": 118835345.07000005,
+          "change_pct": 17.4
+        },
+        {
           "program_name": "Non-Proliferation, Anti-Terrorism, Demining and Related Programs, International Security Assistance, State",
           "fiscal_year": 2026,
-          "current_amount": 842165617.12,
+          "current_amount": 842163091.91,
           "previous_amount": 746557427.57,
-          "change_amount": 95608189.54999995,
+          "change_amount": 95605664.33999991,
           "change_pct": 12.81
         },
         {
           "program_name": "Diplomatic and Consular Programs, State",
           "fiscal_year": 2026,
-          "current_amount": 3667569813.07,
-          "previous_amount": 3573985651.34,
-          "change_amount": 93584161.73000002,
-          "change_pct": 2.62
+          "current_amount": 3667388419.13,
+          "previous_amount": 3573942465.02,
+          "change_amount": 93445954.11000013,
+          "change_pct": 2.61
         },
         {
           "program_name": "Peacekeeping Operations, Funds Appropriated to the President",
@@ -185,17 +185,17 @@
         {
           "program_name": "Embassy Security, Construction, and Maintenance, State",
           "fiscal_year": 2026,
-          "current_amount": 1361752981.11,
+          "current_amount": 1361785915.21,
           "previous_amount": 1332175935.81,
-          "change_amount": 29577045.299999952,
+          "change_amount": 29609979.400000095,
           "change_pct": 2.22
         },
         {
           "program_name": "Working Capital Fund, State",
           "fiscal_year": 2026,
-          "current_amount": 2340411119.05,
-          "previous_amount": 2368893735.37,
-          "change_amount": -28482616.319999695,
+          "current_amount": 2340354484.29,
+          "previous_amount": 2368884641.48,
+          "change_amount": -28530157.190000057,
           "change_pct": -1.2
         }
       ],
@@ -594,7 +594,7 @@
       "contracts_obligated": 22062949510.88,
       "grants_obligated": 2198073000,
       "total_awards_obligated": 24261022510.88,
-      "last_updated": "2026-11-23T22:04:58.240Z",
+      "last_updated": "2026-11-30T23:28:06.745Z",
       "source": "usaspending.gov"
     },
     "department-of-defense": {
@@ -605,33 +605,33 @@
       "budget_totals_by_fiscal_year": [
         {
           "fiscal_year": 2024,
-          "total_obligations": 491370826742.6,
+          "total_obligations": 491329625492.47,
           "total_outlays": 0,
           "total_budget_authority": 0,
           "yoy_change_pct": null
         },
         {
           "fiscal_year": 2025,
-          "total_obligations": 536364511926.43,
+          "total_obligations": 536296084764.74,
           "total_outlays": 0,
           "total_budget_authority": 0,
-          "yoy_change_pct": 9.16
+          "yoy_change_pct": 9.15
         },
         {
           "fiscal_year": 2026,
-          "total_obligations": 449842506989.48,
+          "total_obligations": 449998988779.42004,
           "total_outlays": 0,
           "total_budget_authority": 0,
-          "yoy_change_pct": -16.13
+          "yoy_change_pct": -16.09
         }
       ],
       "program_funding_changes": [
         {
           "program_name": "Operation and Maintenance, Navy",
           "fiscal_year": 2026,
-          "current_amount": 13149815323.16,
+          "current_amount": 13149825178.39,
           "previous_amount": 34832150354.91,
-          "change_amount": -21682335031.750004,
+          "change_amount": -21682325176.520004,
           "change_pct": -62.25
         },
         {
@@ -645,50 +645,50 @@
         {
           "program_name": "Operation and Maintenance, Army",
           "fiscal_year": 2026,
-          "current_amount": 24248845786.34,
-          "previous_amount": 30764984216.63,
-          "change_amount": -6516138430.290001,
-          "change_pct": -21.18
+          "current_amount": 24245046485.28,
+          "previous_amount": 30743779755.53,
+          "change_amount": -6498733270.25,
+          "change_pct": -21.14
         },
         {
           "program_name": "Golden Dome for America Fund, Defense",
           "fiscal_year": 2026,
-          "current_amount": 9326737493.72,
-          "previous_amount": 4356708946.37,
-          "change_amount": 4970028547.349999,
-          "change_pct": 114.08
+          "current_amount": 9346840923.48,
+          "previous_amount": 4336605516.61,
+          "change_amount": 5010235406.87,
+          "change_pct": 115.53
         },
         {
           "program_name": "Other Procurement, Army",
           "fiscal_year": 2026,
-          "current_amount": 10769680971.84,
+          "current_amount": 10769405307.24,
           "previous_amount": 15550652119.46,
-          "change_amount": -4780971147.619999,
-          "change_pct": -30.74
+          "change_amount": -4781246812.219999,
+          "change_pct": -30.75
         },
         {
           "program_name": "Procurement of Ammunition, Army",
           "fiscal_year": 2026,
-          "current_amount": 4173243248.24,
+          "current_amount": 4173018967.67,
           "previous_amount": 8426606030.87,
-          "change_amount": -4253362782.63,
+          "change_amount": -4253587063.2,
           "change_pct": -50.48
         },
         {
           "program_name": "Missile Procurement, Army",
           "fiscal_year": 2026,
-          "current_amount": 15515025895.49,
+          "current_amount": 15514651288.98,
           "previous_amount": 11733838431.55,
-          "change_amount": 3781187463.9400005,
+          "change_amount": 3780812857.4300003,
           "change_pct": 32.22
         },
         {
           "program_name": "Defense Health Program, Defense",
           "fiscal_year": 2026,
-          "current_amount": 7743363940.27,
-          "previous_amount": 10936376349.35,
-          "change_amount": -3193012409.08,
-          "change_pct": -29.2
+          "current_amount": 7751286880.49,
+          "previous_amount": 10909272919.59,
+          "change_amount": -3157986039.1000004,
+          "change_pct": -28.95
         },
         {
           "program_name": "Other Procurement, Navy",
@@ -701,58 +701,58 @@
         {
           "program_name": "Aircraft Procurement, Army",
           "fiscal_year": 2026,
-          "current_amount": 5513823449.54,
+          "current_amount": 5512137811.3,
           "previous_amount": 8349888399.74,
-          "change_amount": -2836064950.2,
-          "change_pct": -33.97
+          "change_amount": -2837750588.4399996,
+          "change_pct": -33.99
         },
         {
           "program_name": "Research, Development, Test, and Evaluation, Navy",
           "fiscal_year": 2026,
-          "current_amount": 26662506583.56,
+          "current_amount": 26663044408.79,
           "previous_amount": 23925221958.85,
-          "change_amount": 2737284624.710003,
+          "change_amount": 2737822449.9400024,
           "change_pct": 11.44
         },
         {
           "program_name": "Research, Development, Test, and Evaluation, Defense-Wide",
           "fiscal_year": 2026,
-          "current_amount": 45529936845.48,
-          "previous_amount": 48200981094.27,
-          "change_amount": -2671044248.7899933,
-          "change_pct": -5.54
+          "current_amount": 45554702373.05,
+          "previous_amount": 48176206929.73,
+          "change_amount": -2621504556.6800003,
+          "change_pct": -5.44
         },
         {
           "program_name": "Operation and Maintenance, Defense-Wide, Defense",
           "fiscal_year": 2026,
-          "current_amount": 37045516849.42,
-          "previous_amount": 39666351685.08,
-          "change_amount": -2620834835.6600037,
-          "change_pct": -6.61
+          "current_amount": 37066067957.08,
+          "previous_amount": 39646248255.32,
+          "change_amount": -2580180298.239998,
+          "change_pct": -6.51
         },
         {
           "program_name": "Operation and Maintenance, Air Force",
           "fiscal_year": 2026,
-          "current_amount": 27056548839.43,
-          "previous_amount": 29527697017.94,
-          "change_amount": -2471148178.5099983,
-          "change_pct": -8.37
+          "current_amount": 27041570788.65,
+          "previous_amount": 29527938829.94,
+          "change_amount": -2486368041.289997,
+          "change_pct": -8.42
         },
         {
           "program_name": "Procurement of Weapons and Tracked Combat Vehicles, Army",
           "fiscal_year": 2026,
-          "current_amount": 7408028114.67,
+          "current_amount": 7408026821.09,
           "previous_amount": 9796795828.19,
-          "change_amount": -2388767713.5200005,
+          "change_amount": -2388769007.1000004,
           "change_pct": -24.38
         },
         {
           "program_name": "Research, Development, Test and Evaluation, Army",
           "fiscal_year": 2026,
-          "current_amount": 29457177882.96,
-          "previous_amount": 31723891849.36,
-          "change_amount": -2266713966.4000015,
-          "change_pct": -7.15
+          "current_amount": 29475561571.46,
+          "previous_amount": 31703488298.82,
+          "change_amount": -2227926727.3600006,
+          "change_pct": -7.03
         },
         {
           "program_name": "Construction, Corps of Engineers - Civil",
@@ -773,10 +773,10 @@
         {
           "program_name": "Operation and Maintenance, Space Force",
           "fiscal_year": 2026,
-          "current_amount": 4970576220.39,
-          "previous_amount": 6617880435.71,
-          "change_amount": -1647304215.3199997,
-          "change_pct": -24.89
+          "current_amount": 4990570708.21,
+          "previous_amount": 6597777005.95,
+          "change_amount": -1607206297.7399998,
+          "change_pct": -24.36
         },
         {
           "program_name": "National Guard and Reserve Equipment Account, Defense",
@@ -1182,7 +1182,7 @@
       "contracts_obligated": 589998367673.7399,
       "grants_obligated": 0,
       "total_awards_obligated": 589998367673.7399,
-      "last_updated": "2026-11-23T22:05:04.422Z",
+      "last_updated": "2026-11-30T23:28:09.091Z",
       "source": "usaspending.gov"
     },
     "department-of-justice": {
@@ -1193,24 +1193,24 @@
       "budget_totals_by_fiscal_year": [
         {
           "fiscal_year": 2024,
-          "total_obligations": 14140491636.52,
+          "total_obligations": 14160384687.69,
           "total_outlays": 0,
           "total_budget_authority": 0,
           "yoy_change_pct": null
         },
         {
           "fiscal_year": 2025,
-          "total_obligations": 11221015820.18,
+          "total_obligations": 11231401994.89,
           "total_outlays": 0,
           "total_budget_authority": 0,
-          "yoy_change_pct": -20.65
+          "yoy_change_pct": -20.68
         },
         {
           "fiscal_year": 2026,
-          "total_obligations": 11421218202.16,
+          "total_obligations": 11447028424.01,
           "total_outlays": 0,
           "total_budget_authority": 0,
-          "yoy_change_pct": 1.78
+          "yoy_change_pct": 1.92
         }
       ],
       "program_funding_changes": [
@@ -1263,20 +1263,20 @@
           "change_pct": 1894.1
         },
         {
+          "program_name": "Salaries and Expenses, Federal Prison System, Justice",
+          "fiscal_year": 2026,
+          "current_amount": 2261002250.57,
+          "previous_amount": 1920724219.94,
+          "change_amount": 340278030.6300001,
+          "change_pct": 17.72
+        },
+        {
           "program_name": "Section 100054 Activities, One Big Beautiful Bill Act, General Legal Activities, Justice",
           "fiscal_year": 2026,
           "current_amount": 578903355.5,
           "previous_amount": 244190990.82,
           "change_amount": 334712364.68,
           "change_pct": 137.07
-        },
-        {
-          "program_name": "Salaries and Expenses, Federal Prison System, Justice",
-          "fiscal_year": 2026,
-          "current_amount": 2248782352.21,
-          "previous_amount": 1920724219.94,
-          "change_amount": 328058132.27,
-          "change_pct": 17.08
         },
         {
           "program_name": "Violence Against Women Prevention and Prosecution Programs, Office of Justice Programs, Justice",
@@ -1289,10 +1289,10 @@
         {
           "program_name": "Salaries and Expenses, United States Attorneys, Justice",
           "fiscal_year": 2026,
-          "current_amount": 325053879.24,
-          "previous_amount": 209078802.64,
-          "change_amount": 115975076.60000002,
-          "change_pct": 55.47
+          "current_amount": 325069879.24,
+          "previous_amount": 209079802.64,
+          "change_amount": 115990076.60000002,
+          "change_pct": 55.48
         },
         {
           "program_name": "Research, Evaluation, and Statistics, Office of Justice Programs, Justice",
@@ -1337,10 +1337,10 @@
         {
           "program_name": "Fees and Expenses of Witnesses, Justice",
           "fiscal_year": 2026,
-          "current_amount": 207650707.78,
+          "current_amount": 207606112.78,
           "previous_amount": 142265533.73,
-          "change_amount": 65385174.05000001,
-          "change_pct": 45.96
+          "change_amount": 65340579.05000001,
+          "change_pct": 45.93
         },
         {
           "program_name": "Bridging Immigration-Related Deficits Experienced Nationwide Fund, Office of Justice Program, Justice",
@@ -1770,7 +1770,7 @@
       "contracts_obligated": 7824918849.37,
       "grants_obligated": 586183715,
       "total_awards_obligated": 8411102564.37,
-      "last_updated": "2026-11-23T22:05:05.099Z",
+      "last_updated": "2026-11-30T23:28:10.213Z",
       "source": "usaspending.gov"
     },
     "department-of-the-treasury": {
@@ -1795,7 +1795,7 @@
         },
         {
           "fiscal_year": 2026,
-          "total_obligations": 7137740778.59,
+          "total_obligations": 7137889910.990001,
           "total_outlays": 0,
           "total_budget_authority": 0,
           "yoy_change_pct": -22.48
@@ -1821,10 +1821,10 @@
         {
           "program_name": "Treasury Franchise Fund, Treasury",
           "fiscal_year": 2026,
-          "current_amount": 781367495.36,
+          "current_amount": 781516627.76,
           "previous_amount": 1267764556.23,
-          "change_amount": -486397060.87,
-          "change_pct": -38.37
+          "change_amount": -486247928.47,
+          "change_pct": -38.35
         },
         {
           "program_name": "Capital Magnet Fund, Community Development Financial Institutions, Departmental Offices, Treasury",
@@ -2345,7 +2345,7 @@
           "award_id": "2031ZA17C00174",
           "generated_internal_id": "CONT_AWD_2031ZA17C00174_2041_-NONE-_-NONE-",
           "recipient_name": "KOENIG & BAUER BANKNOTE SOLUTIONS SA",
-          "amount": 128453348.6,
+          "amount": 128534295.7,
           "award_type": "contract",
           "award_type_label": "Unknown",
           "awarding_agency": "Department of the Treasury",
@@ -2355,10 +2355,10 @@
           "source_url": null
         }
       ],
-      "contracts_obligated": 6350072486.44,
+      "contracts_obligated": 6350153433.539999,
       "grants_obligated": 0,
-      "total_awards_obligated": 6350072486.44,
-      "last_updated": "2026-11-23T22:05:05.748Z",
+      "total_awards_obligated": 6350153433.539999,
+      "last_updated": "2026-11-30T23:28:10.773Z",
       "source": "usaspending.gov"
     },
     "department-of-health-and-human-services": {
@@ -2946,7 +2946,7 @@
       "contracts_obligated": 0,
       "grants_obligated": 804970626326,
       "total_awards_obligated": 804970626326,
-      "last_updated": "2026-11-23T22:05:06.744Z",
+      "last_updated": "2026-11-30T23:28:11.511Z",
       "source": "usaspending.gov"
     },
     "department-of-homeland-security": {
@@ -2971,7 +2971,7 @@
         },
         {
           "fiscal_year": 2026,
-          "total_obligations": 103725432418.06,
+          "total_obligations": 103726980715.95001,
           "total_outlays": 0,
           "total_budget_authority": 0,
           "yoy_change_pct": 69.77
@@ -2989,9 +2989,9 @@
         {
           "program_name": "Disaster Relief Fund, Federal Emergency Management Agency, Homeland Security",
           "fiscal_year": 2026,
-          "current_amount": 21549886487.25,
+          "current_amount": 21549971663.67,
           "previous_amount": 31571278164.5,
-          "change_amount": -10021391677.25,
+          "change_amount": -10021306500.830002,
           "change_pct": -31.74
         },
         {
@@ -3029,9 +3029,9 @@
         {
           "program_name": "Operations and Support, Coast Guard, Homeland Security",
           "fiscal_year": 2026,
-          "current_amount": 3016275879.56,
+          "current_amount": 3016278129.56,
           "previous_amount": 1881718073.01,
-          "change_amount": 1134557806.55,
+          "change_amount": 1134560056.55,
           "change_pct": 60.29
         },
         {
@@ -3045,9 +3045,9 @@
         {
           "program_name": "Federal Assistance, Federal Emergency Management Agency, Homeland Security",
           "fiscal_year": 2026,
-          "current_amount": 1476820462.43,
+          "current_amount": 1476919643.85,
           "previous_amount": 2427888449.33,
-          "change_amount": -951067986.8999999,
+          "change_amount": -950968805.48,
           "change_pct": -39.17
         },
         {
@@ -3101,9 +3101,9 @@
         {
           "program_name": "Operations and Support, Management Directorate, Departmental Management, Intelligence, Situational Awareness, and Oversight, Homeland Security",
           "fiscal_year": 2026,
-          "current_amount": 1186945136.45,
+          "current_amount": 1186914010.13,
           "previous_amount": 909600631.16,
-          "change_amount": 277344505.2900001,
+          "change_amount": 277313378.97000015,
           "change_pct": 30.49
         },
         {
@@ -3209,7 +3209,7 @@
           "award_id": "HSCG2316CAFR625",
           "generated_internal_id": "CONT_AWD_HSCG2316CAFR625_7008_-NONE-_-NONE-",
           "recipient_name": "BOLLINGER SHIPYARDS LOCKPORT, L.L.C.",
-          "amount": 2099442660.08,
+          "amount": 2115797977.08,
           "award_type": "contract",
           "award_type_label": "Unknown",
           "awarding_agency": "Department of Homeland Security",
@@ -3531,10 +3531,10 @@
           "source_url": null
         }
       ],
-      "contracts_obligated": 43637863790.94,
+      "contracts_obligated": 43654219107.94,
       "grants_obligated": 10543836418.25,
-      "total_awards_obligated": 54181700209.19,
-      "last_updated": "2026-11-23T22:05:07.415Z",
+      "total_awards_obligated": 54198055526.19,
+      "last_updated": "2026-11-30T23:28:13.240Z",
       "source": "usaspending.gov"
     },
     "environmental-protection-agency": {
@@ -4090,7 +4090,7 @@
       "contracts_obligated": 0,
       "grants_obligated": 27246581972,
       "total_awards_obligated": 27246581972,
-      "last_updated": "2026-11-23T22:05:08.206Z",
+      "last_updated": "2026-11-30T23:28:13.772Z",
       "source": "usaspending.gov"
     },
     "department-of-the-interior": {
@@ -4545,6 +4545,19 @@
           "source_url": null
         },
         {
+          "award_id": "140D0419F0183",
+          "generated_internal_id": "CONT_AWD_140D0419F0183_1406_47QTCA19D0036_4732",
+          "recipient_name": "PLANET TECHNOLOGIES, INC.",
+          "amount": 223255644.61,
+          "award_type": "contract",
+          "award_type_label": "Unknown",
+          "awarding_agency": "Department of the Interior",
+          "awarding_sub_agency": "Departmental Offices",
+          "action_date": null,
+          "description": "EMAIL & COLLABORATION SOLUTION. THIS ENTERPRISE-WIDE ORDER PROVIDES O365/M365 LICENSING FOR ALL OF DOI AS WELL AS ANY ASSOCIATED TRAINING SUPPORT.",
+          "source_url": null
+        },
+        {
           "award_id": "140A1624F0105",
           "generated_internal_id": "CONT_AWD_140A1624F0105_1450_140A1623D0026_1450",
           "recipient_name": "TEPA EC, LLC",
@@ -4581,19 +4594,6 @@
           "awarding_sub_agency": "Departmental Offices",
           "action_date": null,
           "description": "PEO EIS ENGINEERING SUPPORT SERVICES FOR AIRCOE.    IGF::CT::IGF",
-          "source_url": null
-        },
-        {
-          "award_id": "140D0419F0183",
-          "generated_internal_id": "CONT_AWD_140D0419F0183_1406_47QTCA19D0036_4732",
-          "recipient_name": "PLANET TECHNOLOGIES, INC.",
-          "amount": 201573396.46,
-          "award_type": "contract",
-          "award_type_label": "Unknown",
-          "awarding_agency": "Department of the Interior",
-          "awarding_sub_agency": "Departmental Offices",
-          "action_date": null,
-          "description": "EMAIL & COLLABORATION SOLUTION. THIS ENTERPRISE-WIDE ORDER PROVIDES O365/M365 LICENSING FOR ALL OF DOI AS WELL AS ANY ASSOCIATED TRAINING SUPPORT.",
           "source_url": null
         },
         {
@@ -4675,10 +4675,10 @@
           "source_url": null
         }
       ],
-      "contracts_obligated": 5832852896.59,
+      "contracts_obligated": 5854535144.74,
       "grants_obligated": 2580531222.3,
-      "total_awards_obligated": 8413384118.89,
-      "last_updated": "2026-11-23T22:05:08.779Z",
+      "total_awards_obligated": 8435066367.04,
+      "last_updated": "2026-11-30T23:28:15.311Z",
       "source": "usaspending.gov"
     },
     "department-of-agriculture": {
@@ -4689,24 +4689,24 @@
       "budget_totals_by_fiscal_year": [
         {
           "fiscal_year": 2024,
-          "total_obligations": 68615850648.64001,
+          "total_obligations": 68615700648.64001,
           "total_outlays": 0,
           "total_budget_authority": 0,
           "yoy_change_pct": null
         },
         {
           "fiscal_year": 2025,
-          "total_obligations": 67633197475.71,
+          "total_obligations": 67633217153.73,
           "total_outlays": 0,
           "total_budget_authority": 0,
           "yoy_change_pct": -1.43
         },
         {
           "fiscal_year": 2026,
-          "total_obligations": 62192638128.03,
+          "total_obligations": 62199616246.009995,
           "total_outlays": 0,
           "total_budget_authority": 0,
-          "yoy_change_pct": -8.04
+          "yoy_change_pct": -8.03
         }
       ],
       "program_funding_changes": [
@@ -4721,9 +4721,9 @@
         {
           "program_name": "State and Private Forestry, Forest Service, Agriculture",
           "fiscal_year": 2026,
-          "current_amount": 462639936.92,
+          "current_amount": 462640296.92,
           "previous_amount": 1377249902.96,
-          "change_amount": -914609966.04,
+          "change_amount": -914609606.04,
           "change_pct": -66.41
         },
         {
@@ -4762,8 +4762,8 @@
           "program_name": "Child Nutrition Programs, Food and Nutrition Service",
           "fiscal_year": 2026,
           "current_amount": 32728462460.71,
-          "previous_amount": 33121588026.19,
-          "change_amount": -393125565.47999954,
+          "previous_amount": 33121587924.19,
+          "change_amount": -393125463.47999954,
           "change_pct": -1.19
         },
         {
@@ -4786,8 +4786,8 @@
           "program_name": "Supplemental Nutrition Assistance Program, Food and Nutrition Service, Agriculture",
           "fiscal_year": 2026,
           "current_amount": 7588282213.21,
-          "previous_amount": 7861508975.04,
-          "change_amount": -273226761.8299999,
+          "previous_amount": 7861510369.17,
+          "change_amount": -273228155.96000004,
           "change_pct": -3.48
         },
         {
@@ -4841,17 +4841,17 @@
         {
           "program_name": "Funds for Strengthening Markets, Income, and Supply (Section 32), Agriculture",
           "fiscal_year": 2026,
-          "current_amount": 1431670962.61,
-          "previous_amount": 1556287716.67,
-          "change_amount": -124616754.06000018,
+          "current_amount": 1431657979.34,
+          "previous_amount": 1556295263.56,
+          "change_amount": -124637284.22000003,
           "change_pct": -8.01
         },
         {
           "program_name": "Capital Improvement and Maintenance, Forest Service, Agriculture",
           "fiscal_year": 2026,
-          "current_amount": 722230104.61,
+          "current_amount": 722245137.69,
           "previous_amount": 603263865.82,
-          "change_amount": 118966238.78999996,
+          "change_amount": 118981271.87,
           "change_pct": 19.72
         },
         {
@@ -5266,7 +5266,7 @@
       "contracts_obligated": 0,
       "grants_obligated": 55784031325.450005,
       "total_awards_obligated": 55784031325.450005,
-      "last_updated": "2026-11-23T22:05:10.817Z",
+      "last_updated": "2026-11-30T23:28:16.850Z",
       "source": "usaspending.gov"
     },
     "department-of-commerce": {
@@ -5284,14 +5284,14 @@
         },
         {
           "fiscal_year": 2025,
-          "total_obligations": 25199298502.829998,
+          "total_obligations": 25199303234.25,
           "total_outlays": 0,
           "total_budget_authority": 0,
           "yoy_change_pct": -27.48
         },
         {
           "fiscal_year": 2026,
-          "total_obligations": 7040750426.18,
+          "total_obligations": 7040797085.24,
           "total_outlays": 0,
           "total_budget_authority": 0,
           "yoy_change_pct": -72.06
@@ -5349,9 +5349,9 @@
         {
           "program_name": "Salaries and Expenses, United States Patent and Trademark Office, Commerce",
           "fiscal_year": 2026,
-          "current_amount": 1053901216.16,
+          "current_amount": 1053885650.72,
           "previous_amount": 858523014.58,
-          "change_amount": 195378201.57999992,
+          "change_amount": 195362636.14,
           "change_pct": 22.76
         },
         {
@@ -5721,19 +5721,6 @@
           "source_url": null
         },
         {
-          "award_id": "0220B066",
-          "generated_internal_id": "ASST_NON_0220B066_013",
-          "recipient_name": "AK DEPARTMENT OF COMMERCE COMMUNITY ECONO",
-          "amount": 1017139672,
-          "award_type": "grant",
-          "award_type_label": "PROJECT GRANT (B)",
-          "awarding_agency": "Department of Commerce",
-          "awarding_sub_agency": "National Institute of Standards and Technology",
-          "action_date": null,
-          "description": "PURPOSE: THE PURPOSE OF THIS GRANT IS TO SUPPORT CLOSING THE BROADBAND AVAILABILITY GAP AND SUPPORT THE DEVELOPMENT OF A FIVE-YEAR ACTION PLAN.THE PROPOSED PROJECT INCLUDES THE FOLLOWING PLANNING AND PRE-DEPLOYMENT ACTIVITIES:  RESEARCH AND DATA COLLECTION, INCLUDING INITIAL IDENTIFICATION OF UNSERVED LOCATIONS AND UNDERSERVED LOCATIONS CONSISTENT WITH RULES, REGULATIONS, AND PROCESSES COMMISSION HAS ESTABLISHED FOR MAKING DETERMINATIONS IN BROADBAND DATA MAPS; PROVIDING TECHNICAL ASSISTANCE TO POTENTIAL SUBGRANTEES, INCLUDING THROUGH WORKSHOPS AND EVENTS; TRAINING FOR EMPLOYEES OF BROADBAND PROGRAM OR OFFICE OF ELIGIBLE ENTITY OR EMPLOYEES OR POLITICAL SUBDIVISIONS OF ELIGIBLE ENTITY, AND RELATED STAFFING CAPACITY OR CONSULTING OR CONTRACTED SUPPORT TO EFFECTUATE GOALS OF BEAD PROGRAM; ESTABLISHING, OPERATING, OR INCREASING CAPACITY OF A BROADBAND OFFICE THAT OVERSEES BROADBAND PROGRAMS AND BROADBAND DEPLOYMENT IN AN ELIGIBLE ENTITY; ASSET MAPPING ACROSS THE ELIGIBLE ENTITY TO CATALOGUE BROADBAND ADOPTION, AFFORDABILITY, EQUITY, ACCESS AND DEPLOYMENT ACTIVITIES OCCURRING WITHIN THE ELIGIBLE ENTITY; COSTS ASSOCIATED WITH MEETING THE LOCAL COORDINATION REQUIREMENTS IN SECTION IV.C.1.C OF THIS NOFO INCLUDING CAPACITY BUILDING AT THE LOCAL AND REGIONAL LEVELS OR CONTRACTED SUPPORT; AND REASONABLE POST-NOFO, PRE-AWARD EXPENSES <$100,000 RELATING TO PREPARATION OF PROGRAM SUBMISSIONS OR ADDING ADDITIONAL CAPACITY IN PREPARATION FOR BEAD PROGRAM.EXPECTED OUTCOMES: THE OUTCOMES OF ALASKA'S PROPOSED PROJECT, \"CONNECT NORTH!,\" ARE A COMPREHENSIVE FIVE-YEAR ACTION PLAN, INITIAL AND FINAL PROPOSALS, AND CLIMATE THREAT ASSESSMENT, IDENTIFYING ALASKA'S BROADBAND ACCESS, AFFORDABILITY, EQUITY, AND ADOPTION NEEDS; SERVING AS A BENCHMARK FOR ADOPTING STRATEGIES, GOALS, AND INITIAL MEASURES FOR CONNECTING ALL RESIDENTS OF ALASKA WITH RELIABLE BROADBAND SERVICE; ALLOWING NATIVE ALASKANS TO MAINTAIN A TRADITIONAL CULTURAL LIFESTYLE WHILE FULLY PARTICIPATING IN THE GLOBAL ECONOMY; AND MAKING IT POSSIBLE FOR EVERY ALASKAN TO PARTICIPATE AND BE COMPETITIVE IN THE GLOBAL COMMUNITY BY FACILITATING ACCESS TO THE FULL BENEFITS OF BROADBAND WITH IMPROVED QUALITY OF SERVICE AND LOWER COSTS.  MORE SPECIFIC OUTCOMES INCLUDE RESEARCH THAT WILL HELP INFORM DECISIONS THROUGHOUT PROGRAM DELIVERY AND SUCCESSFUL ACHIEVEMENTS OF DELIVERABLES. INTENDED BENEFICIARIES: THE INTENDED BENEFICIARIES ARE UNSERVED AND UNDERSERVED GROUPS IN THE STATE OF ALASKA WITH A FOCUS ON RURAL AND UNSERVED POPULATIONS.SUBRECIPIENT ACTIVITIES: THE RECIPIENT DOES NOT INTEND TO SUBAWARD FUNDS",
-          "source_url": null
-        },
-        {
           "award_id": "0320B151",
           "generated_internal_id": "ASST_NON_0320B151_013",
           "recipient_name": "ARIZONA COMMERCE AUTHORITY",
@@ -5849,12 +5836,25 @@
           "action_date": null,
           "description": "PURPOSE: THE PURPOSE OF THIS GRANT IS TO SUPPORT CLOSING THE BROADBAND AVAILABILITY GAP AND SUPPORT THE DEVELOPMENT OF A FIVE-YEAR ACTION PLAN.THE PROPOSED PROJECT INCLUDES THE FOLLOWING PLANNING AND PRE-DEPLOYMENT ACTIVITIES:  RESEARCH AND DATA COLLECTION, INCLUDING INITIAL IDENTIFICATION OF UNSERVED LOCATIONS AND UNDERSERVED LOCATIONS CONSISTENT WITH RULES, REGULATIONS, AND PROCESSES COMMISSION HAS ESTABLISHED FOR MAKING DETERMINATIONS IN BROADBAND DATA MAPS; PUBLICATIONS, OUTREACH, AND COMMUNICATIONS SUPPORT; TRAINING FOR EMPLOYEES OF BROADBAND PROGRAM OR OFFICE OF ELIGIBLE ENTITY OR EMPLOYEES OR POLITICAL SUBDIVISIONS OF ELIGIBLE ENTITY, AND RELATED STAFFING CAPACITY OR CONSULTING OR CONTRACTED SUPPORT TO EFFECTUATE GOALS OF BEAD PROGRAM; ESTABLISHING, OPERATING, OR INCREASING CAPACITY OF A BROADBAND OFFICE THAT OVERSEES BROADBAND PROGRAMS AND BROADBAND DEPLOYMENT IN AN ELIGIBLE ENTITY; ASSET MAPPING ACROSS THE ELIGIBLE ENTITY TO CATALOGUE BROADBAND ADOPTION, AFFORDABILITY, EQUITY, ACCESS AND DEPLOYMENT ACTIVITIES OCCURRING WITHIN THE ELIGIBLE ENTITY; CONDUCTING SURVEYS OF UNSERVED, UNDERSERVED, AND UNDERREPRESENTED COMMUNITIES TO BETTER UNDERSTAND BARRIERS TO ADOPTION; AND COSTS ASSOCIATED WITH MEETING THE LOCAL COORDINATION REQUIREMENTS IN SECTION IV.C.1.C OF THIS NOFO INCLUDING CAPACITY BUILDING AT THE LOCAL AND REGIONAL LEVELS OR CONTRACTED SUPPORT. EXPECTED OUTCOMES: THE OUTCOMES OF OREGON'S PROPOSED \"BROADBAND DEPLOYMENT PROJECT,\" ARE A COMPREHENSIVE, INFORMED FIVE-YEAR ACTION PLAN, INITIAL PROPOSAL, AND FINAL PROPOSAL, MAXIMIZING THE IMPACT OF BEAD FUNDS TO IMPROVE BROADBAND ACCESS AND RESILIENCE THROUGHOUT OREGON'S UNSERVED AND UNDERSERVED COMMUNITIES WHILE ADDRESSING PERSISTENT EQUITY ISSUES RELATING TO INTERNET ACCESS TO SERVE AS A STEP TOWARDS CONNECTING ALL OREGONIANS TO RELIABLE AND AFFORDABLE BROADBAND SERVICE. INTENDED BENEFICIARIES: THE INTENDED BENEFICIARIES ARE UNSERVED AND UNDERSERVED GROUPS IN THE STATE OF OREGON WITH A FOCUS ON RURAL AND UNSERVED POPULATIONS.SUBRECIPIENT ACTIVITIES: THE RECIPIENT DOES INTEND TO SUBAWARD FUNDS TO THE UNIVERSITY OF OREGON AND OTHER SUBRECIPIENTS NOT YET IDENTIFIED.",
           "source_url": null
+        },
+        {
+          "award_id": "3520B296",
+          "generated_internal_id": "ASST_NON_3520B296_013",
+          "recipient_name": "INFORMATION TECHNOLOGY, NEW MEXICO DEPARTMENT OF",
+          "amount": 675372311.9,
+          "award_type": "grant",
+          "award_type_label": "PROJECT GRANT (B)",
+          "awarding_agency": "Department of Commerce",
+          "awarding_sub_agency": "National Institute of Standards and Technology",
+          "action_date": null,
+          "description": "PURPOSE: THE PURPOSE OF THIS GRANT IS TO SUPPORT CLOSING THE BROADBAND AVAILABILITY GAP AND SUPPORT THE DEVELOPMENT OF A FIVE-YEAR ACTION PLAN.ACTIVITIES TO BE PERFORMED: THE PROPOSED PROJECT INCLUDES THE FOLLOWING PLANNING AND PRE-DEPLOYMENT ACTIVITIES:  RESEARCH AND DATA COLLECTION, INCLUDING INITIAL IDENTIFICATION OF UNSERVED LOCATIONS AND UNDERSERVED LOCATIONS CONSISTENT WITH RULES, REGULATIONS, AND PROCESSES COMMISSION HAS ESTABLISHED FOR MAKING DETERMINATIONS IN BROADBAND DATA MAPS; PUBLICATIONS, OUTREACH, AND COMMUNICATIONS SUPPORT; PROVIDING TECHNICAL ASSISTANCE TO POTENTIAL SUBGRANTEES, INCLUDING THROUGH WORKSHOPS AND EVENTS; ESTABLISHING, OPERATING, OR INCREASING CAPACITY OF A BROADBAND OFFICE THAT OVERSEES BROADBAND PROGRAMS AND BROADBAND DEPLOYMENT IN AN ELIGIBLE ENTITY; ASSET MAPPING ACROSS THE ELIGIBLE ENTITY TO CATALOGUE BROADBAND ADOPTION, AFFORDABILITY, EQUITY, ACCESS AND DEPLOYMENT ACTIVITIES OCCURRING WITHIN THE ELIGIBLE ENTITY; CONDUCTING SURVEYS OF UNSERVED, UNDERSERVED, AND UNDERREPRESENTED COMMUNITIES TO BETTER UNDERSTAND BARRIERS TO ADOPTION; COSTS ASSOCIATED WITH MEETING THE LOCAL COORDINATION REQUIREMENTS IN SECTION IV.C.1.C OF THIS NOFO INCLUDING CAPACITY BUILDING AT THE LOCAL AND REGIONAL LEVELS OR CONTRACTED SUPPORT; REASONABLE POST-NOFO, PRE-AWARD EXPENSES <$100,000 RELATING TO PREPARATION OF PROGRAM SUBMISSIONS OR ADDING ADDITIONAL CAPACITY IN PREPARATION FOR BEAD PROGRAM EXPECTED OUTCOMES: THE OUTCOMES OF NEW MEXICO'S PROPOSED PROJECT, \" CONNECT NEW MEXICO BROADBAND EQUITY, ACCESS, AND DEPLOYMENT PROJECT,\" ARE A COMPREHENSIVE FIVE-YEAR ACTION PLAN THAT WILL IDENTIFY NEW MEXICO'S BROADBAND ACCESS, AFFORDABILITY, EQUITY, AND ADOPTION NEEDS AND SERVE AS A BENCHMARK FOR ADOPTING STRATEGIES, GOALS, AND INITIAL MEASURES FOR CONNECTING ALL RESIDENTS OF NEW MEXICO WITH RELIABLE BROADBAND SERVICE; AND INTEGRATED CLOSELY WITH OUR DIGITAL EQUITY PLANNING GRANT WORK, ENSURING EFFICIENT, HOLISTIC, AND EFFECTIVE OUTREACH AND ENGAGEMENT FOCUSING SIMULTANEOUSLY ON THE BENEFITS OF STATEWIDE BROADBAND EXPANSION AND DIGITAL EQUITY.  MORE SPECIFICALLY, OUTCOMES INCLUDE A DETAILED UNDERSTANDING OF WHERE BROADBAND IS/IS NOT AVAILABLE, VARIOUS FACTORS CONTRIBUTING TO GAPS IN ACCESS, ADOPTION, AND UTILIZATION, AND INFORMED PLANS TO DEPLOY THE BEAD PROGRAM; CLEAR LINES OF COMMUNICATION AMONG KEY STAKEHOLDERS AND DEMONSTRABLY INCREASED AWARENESS OF AND PARTICIPATION IN PROJECT PROGRAMMING AND RESOURCES; IMPROVED STAKEHOLDER UNDERSTANDING OF PROJECT PROGRAMMING; ENHANCED ABILITY TO PARTICIPATE IN ONE OR MORE OF THE PROGRAMS;  AND/OR DEMONSTRABLE PROGRESS TOWARD ELIMINATING AT LEAST ONE DIGITAL EQUITY GAP-BE IT ACCESS, ADOPTION, OR UTILIZATION; A CLEAR UNDERSTANDING OF THE BROADBAND AND DIGITAL EQUITY STRENGTHS, AVAILABLE RESOURCES, AND OPPORTUNITIES FOR REPLICATION OR SCALING UP OF LOCAL INITIATIVES TO MEET NEEDS AND SHRINK GAPS (IN ACCESS, ADOPTION, AND UTILIZATION); A DEEPER UNDERSTANDING OF LOCATION-SPECIFIC BROADBAND SERVICE, SATISFACTION, AND SUCCESS.INTENDED BENEFICIARIES: THE INTENDED BENEFICIARIES ARE UNSERVED AND UNDERSERVED GROUPS IN THE STATE OF NEW MEXICO WITH A FOCUS ON RURAL AND UNSERVED POPULATIONS.SUBRECIPIENT ACTIVITIES: THE RECIPIENT DOES NOT INTEND TO INTEND TO SUBAWARD FUNDS.",
+          "source_url": null
         }
       ],
       "contracts_obligated": 5130201872.21,
-      "grants_obligated": 32527781266.68,
-      "total_awards_obligated": 37657983138.89,
-      "last_updated": "2026-11-23T22:05:12.048Z",
+      "grants_obligated": 32186013906.58,
+      "total_awards_obligated": 37316215778.79,
+      "last_updated": "2026-11-30T23:28:18.060Z",
       "source": "usaspending.gov"
     },
     "department-of-labor": {
@@ -6390,7 +6390,7 @@
           "award_id": "1605JE21C0003",
           "generated_internal_id": "CONT_AWD_1605JE21C0003_1605_-NONE-_-NONE-",
           "recipient_name": "ADAMS AND ASSOCIATES INC",
-          "amount": 166237956.89,
+          "amount": 167097495.18,
           "award_type": "contract",
           "award_type_label": "Unknown",
           "awarding_agency": "Department of Labor",
@@ -6439,10 +6439,10 @@
           "source_url": null
         }
       ],
-      "contracts_obligated": 708466642.61,
+      "contracts_obligated": 709326180.9000001,
       "grants_obligated": 6924625682.029999,
-      "total_awards_obligated": 7633092324.639998,
-      "last_updated": "2026-11-23T22:05:12.626Z",
+      "total_awards_obligated": 7633951862.929998,
+      "last_updated": "2026-11-30T23:28:18.869Z",
       "source": "usaspending.gov"
     },
     "department-of-transportation": {
@@ -6453,24 +6453,24 @@
       "budget_totals_by_fiscal_year": [
         {
           "fiscal_year": 2024,
-          "total_obligations": 117796213161.77,
+          "total_obligations": 117773859688.77,
           "total_outlays": 0,
           "total_budget_authority": 0,
           "yoy_change_pct": null
         },
         {
           "fiscal_year": 2025,
-          "total_obligations": 132840322427.64,
+          "total_obligations": 132752582158.64,
           "total_outlays": 0,
           "total_budget_authority": 0,
-          "yoy_change_pct": 12.77
+          "yoy_change_pct": 12.72
         },
         {
           "fiscal_year": 2026,
-          "total_obligations": 129102072437.69,
+          "total_obligations": 129093066345.79001,
           "total_outlays": 0,
           "total_budget_authority": 0,
-          "yoy_change_pct": -2.81
+          "yoy_change_pct": -2.76
         }
       ],
       "program_funding_changes": [
@@ -6517,9 +6517,9 @@
         {
           "program_name": "Federal-Aid Highways, Liquidation of Contract Authorization, Federal Highway Administration, Transportation",
           "fiscal_year": 2026,
-          "current_amount": 59790146338.95,
+          "current_amount": 59790041298.05,
           "previous_amount": 57832169541.15,
-          "change_amount": 1957976797.7999954,
+          "change_amount": 1957871756.9000015,
           "change_pct": 3.39
         },
         {
@@ -6534,9 +6534,9 @@
           "program_name": "Transit Infrastructure Grants, Federal Transit Administration, Transportation",
           "fiscal_year": 2026,
           "current_amount": 3030381180.75,
-          "previous_amount": 4635144996.97,
-          "change_amount": -1604763816.2200003,
-          "change_pct": -34.62
+          "previous_amount": 4595455641.97,
+          "change_amount": -1565074461.2200003,
+          "change_pct": -34.06
         },
         {
           "program_name": "National Infrastructure Investments, Office of the Secretary, Transportation",
@@ -6549,10 +6549,10 @@
         {
           "program_name": "Formula and Bus Grants, Liquidation of Contract Authorization, Federal Transit Administration, Transportation",
           "fiscal_year": 2026,
-          "current_amount": 15595591920.69,
-          "previous_amount": 16747297953.23,
-          "change_amount": -1151706032.539999,
-          "change_pct": -6.88
+          "current_amount": 15589700497.69,
+          "previous_amount": 16663257684.23,
+          "change_amount": -1073557186.539999,
+          "change_pct": -6.44
         },
         {
           "program_name": "Neighborhood Access and Environmental Programs, Federal Highway Administration, Transportation",
@@ -6565,9 +6565,9 @@
         {
           "program_name": "Ready Reserve Force, Maritime Administration, Transportation",
           "fiscal_year": 2026,
-          "current_amount": 1683776145.15,
+          "current_amount": 1683780595.15,
           "previous_amount": 761283180.74,
-          "change_amount": 922492964.4100001,
+          "change_amount": 922497414.4100001,
           "change_pct": 121.18
         },
         {
@@ -6897,19 +6897,6 @@
           "source_url": null
         },
         {
-          "award_id": "69A36524520010AMTDC",
-          "generated_internal_id": "ASST_NON_69A36524520010AMTDC_069",
-          "recipient_name": "NATIONAL RAILROAD PASSENGER CORPORATION",
-          "amount": 1276889395,
-          "award_type": "grant",
-          "award_type_label": "COOPERATIVE AGREEMENT (B)",
-          "awarding_agency": "Department of Transportation",
-          "awarding_sub_agency": "Federal Railroad Administration",
-          "action_date": null,
-          "description": "THE GENERAL OBJECTIVE OF THE PROGRAM FUNDED THROUGH THIS AGREEMENT IS FOR AMTRAKTO MAINTAIN CONTINUED SAFE NATIONAL PASSENGER RAIL OPERATIONS, TO PURSUE ACTIVITIESTHAT SUPPORT EFFICIENT SERVICE TO INTERCITY PASSENGER RAIL RIDERSHIP, AND TO ADDRESS ANDCOMPLY WITH ALL SPECIFIED FEDERAL OPERATING REQUIREMENTS AND MANDATES ON REGIONSOUTSIDE THE NEC, KNOWN AS THE NATIONAL NETWORK (NN). THIS INCLUDES ROUTES FORBOTH STATE SUPPORTED AND LONG DISTANCE LINES, AND IN MANY CASES, THIS WILL INCLUDEWORK THAT PROVIDES A SHARED BENEFIT ACROSS THE NEC AND NATIONAL NETWORK.",
-          "source_url": null
-        },
-        {
           "award_id": "69A36525421180FSPDC",
           "generated_internal_id": "ASST_NON_69A36525421180FSPDC_069",
           "recipient_name": "NATIONAL RAILROAD PASSENGER CORPORATION",
@@ -7014,23 +7001,36 @@
           "source_url": null
         },
         {
-          "award_id": "69A36524520000AMTDC",
-          "generated_internal_id": "ASST_NON_69A36524520000AMTDC_069",
-          "recipient_name": "NATIONAL RAILROAD PASSENGER CORPORATION",
-          "amount": 1130734790,
+          "award_id": "NJ-2021-004",
+          "generated_internal_id": "ASST_NON_NJ-2021-004_069",
+          "recipient_name": "NEW JERSEY TRANSIT CORPORATION",
+          "amount": 1129571090,
           "award_type": "grant",
-          "award_type_label": "COOPERATIVE AGREEMENT (B)",
+          "award_type_label": "FORMULA GRANT (A)",
           "awarding_agency": "Department of Transportation",
-          "awarding_sub_agency": "Federal Railroad Administration",
+          "awarding_sub_agency": "Federal Transit Administration",
           "action_date": null,
-          "description": "THE GENERAL OBJECTIVE OF THE PROGRAM FUNDED THROUGH THIS AGREEMENT IS FOR AMTRAKTO MAINTAIN CONTINUED SAFE NATIONAL PASSENGER RAIL OPERATIONS, TO PURSUE ACTIVITIESTHAT SUPPORT EFFICIENT SERVICE TO INTERCITY PASSENGER RAIL RIDERSHIP, AND TO ADDRESS ANDCOMPLY WITH ALL SPECIFIED FEDERAL OPERATING REQUIREMENTS AND MANDATES ON REGIONSOUTSIDE THE NATIONAL NETWORK (NN), KNOWN AS THE NORTHEAST CORRIDOR  (NEC). THISINCLUDES NEC INTERCITY OPERATIONS, AND IN MANY CASES, THIS WILL INCLUDE WORK THATPROVIDES A SHARED BENEFIT ACROSS THE NEC AND NATIONAL NETWORK.",
+          "description": "NJ TRANSIT SECTION 5307 CRRSAA OPERATING ASSISTANCE",
+          "source_url": null
+        },
+        {
+          "award_id": "CA-2016-021",
+          "generated_internal_id": "ASST_NON_CA-2016-021_069",
+          "recipient_name": "SAN DIEGO ASSOCIATION OF GOVERNMENTS",
+          "amount": 1043379997,
+          "award_type": "grant",
+          "award_type_label": "PROJECT GRANT (B)",
+          "awarding_agency": "Department of Transportation",
+          "awarding_sub_agency": "Federal Transit Administration",
+          "action_date": null,
+          "description": "MID-COAST LIGHT RAIL TRANSIT (LRT) CORRIDOR PROJECT",
           "source_url": null
         }
       ],
       "contracts_obligated": 8417432263.16,
-      "grants_obligated": 63533319872.58,
-      "total_awards_obligated": 71950752135.74,
-      "last_updated": "2026-11-23T22:05:13.537Z",
+      "grants_obligated": 63298646774.58,
+      "total_awards_obligated": 71716079037.74,
+      "last_updated": "2026-11-30T23:28:20.250Z",
       "source": "usaspending.gov"
     },
     "department-of-energy": {
@@ -7241,7 +7241,7 @@
           "award_id": "DENA0003525",
           "generated_internal_id": "CONT_AWD_DENA0003525_8900_-NONE-_-NONE-",
           "recipient_name": "NATIONAL TECHNOLOGY & ENGINEERING SOLUTIONS OF SANDIA, LLC",
-          "amount": 44093914875.26,
+          "amount": 44203520945.12,
           "award_type": "contract",
           "award_type_label": "Unknown",
           "awarding_agency": "Department of Energy",
@@ -7267,7 +7267,7 @@
           "award_id": "DEAC5207NA27344",
           "generated_internal_id": "CONT_AWD_DEAC5207NA27344_8900_-NONE-_-NONE-",
           "recipient_name": "LAWRENCE LIVERMORE NATIONAL SECURITY, LLC",
-          "amount": 42157425910.2,
+          "amount": 42238286341.01,
           "award_type": "contract",
           "award_type_label": "Unknown",
           "awarding_agency": "Department of Energy",
@@ -7306,7 +7306,7 @@
           "award_id": "DENA0001942",
           "generated_internal_id": "CONT_AWD_DENA0001942_8900_-NONE-_-NONE-",
           "recipient_name": "CONSOLIDATED NUCLEAR SECURITY, LLC",
-          "amount": 35151184369.83,
+          "amount": 35106991746.75,
           "award_type": "contract",
           "award_type_label": "Unknown",
           "awarding_agency": "Department of Energy",
@@ -7319,7 +7319,7 @@
           "award_id": "DEAC0576RL01830",
           "generated_internal_id": "CONT_AWD_DEAC0576RL01830_8900_-NONE-_-NONE-",
           "recipient_name": "BATTELLE MEMORIAL INSTITUTE",
-          "amount": 31223517818.95,
+          "amount": 31228812310.71,
           "award_type": "contract",
           "award_type_label": "Unknown",
           "awarding_agency": "Department of Energy",
@@ -7332,7 +7332,7 @@
           "award_id": "DEAC0908SR22470",
           "generated_internal_id": "CONT_AWD_DEAC0908SR22470_8900_-NONE-_-NONE-",
           "recipient_name": "SAVANNAH RIVER NUCLEAR SOLUTIONS LLC",
-          "amount": 27995864149.1,
+          "amount": 28070772602.28,
           "award_type": "contract",
           "award_type_label": "Unknown",
           "awarding_agency": "Department of Energy",
@@ -7358,7 +7358,7 @@
           "award_id": "DEAC0705ID14517",
           "generated_internal_id": "CONT_AWD_DEAC0705ID14517_8900_-NONE-_-NONE-",
           "recipient_name": "BATTELLE ENERGY ALLIANCE, LLC",
-          "amount": 26808905230.95,
+          "amount": 27187610809.83,
           "award_type": "contract",
           "award_type_label": "Unknown",
           "awarding_agency": "Department of Energy",
@@ -7384,7 +7384,7 @@
           "award_id": "DEAC0205CH11231",
           "generated_internal_id": "CONT_AWD_DEAC0205CH11231_8900_-NONE-_-NONE-",
           "recipient_name": "THE REGENTS OF THE UNIVERSITY OF CALIFORNIA",
-          "amount": 20172696402.58,
+          "amount": 20193200569.07,
           "award_type": "contract",
           "award_type_label": "Unknown",
           "awarding_agency": "Department of Energy",
@@ -7397,7 +7397,7 @@
           "award_id": "DENA0002839",
           "generated_internal_id": "CONT_AWD_DENA0002839_8900_-NONE-_-NONE-",
           "recipient_name": "HONEYWELL FEDERAL MANUFACTURING & TECHNOLOGIES, LLC",
-          "amount": 18055468609.71,
+          "amount": 18098909897.15,
           "award_type": "contract",
           "award_type_label": "Unknown",
           "awarding_agency": "Department of Energy",
@@ -7436,13 +7436,26 @@
           "award_id": "DEAC0206CH11357",
           "generated_internal_id": "CONT_AWD_DEAC0206CH11357_8900_-NONE-_-NONE-",
           "recipient_name": "UCHICAGO ARGONNE, LLC",
-          "amount": 17738629471.77,
+          "amount": 17752289339.85,
           "award_type": "contract",
           "award_type_label": "Unknown",
           "awarding_agency": "Department of Energy",
           "awarding_sub_agency": "Department of Energy",
           "action_date": null,
           "description": "PERFORMANCE-BASED CONTRACT FOR MANAGEMENT AND OPERATION OF ARGONNE NATIONAL LABORATORY",
+          "source_url": null
+        },
+        {
+          "award_id": "DEAC0276SF00515",
+          "generated_internal_id": "CONT_AWD_DEAC0276SF00515_8900_-NONE-_-NONE-",
+          "recipient_name": "THE LELAND STANFORD JUNIOR UNIVERSITY",
+          "amount": 15131205148.44,
+          "award_type": "contract",
+          "award_type_label": "Unknown",
+          "awarding_agency": "Department of Energy",
+          "awarding_sub_agency": "Department of Energy",
+          "action_date": null,
+          "description": "OPERATION AND MAINTENANCE                                   LINEAR ACCELLERATOR",
           "source_url": null
         },
         {
@@ -7459,23 +7472,10 @@
           "source_url": null
         },
         {
-          "award_id": "DEAC0276SF00515",
-          "generated_internal_id": "CONT_AWD_DEAC0276SF00515_8900_-NONE-_-NONE-",
-          "recipient_name": "THE LELAND STANFORD JUNIOR UNIVERSITY",
-          "amount": 15120780108.84,
-          "award_type": "contract",
-          "award_type_label": "Unknown",
-          "awarding_agency": "Department of Energy",
-          "awarding_sub_agency": "Department of Energy",
-          "action_date": null,
-          "description": "OPERATION AND MAINTENANCE                                   LINEAR ACCELLERATOR",
-          "source_url": null
-        },
-        {
           "award_id": "DEAC3608GO28308",
           "generated_internal_id": "CONT_AWD_DEAC3608GO28308_8900_-NONE-_-NONE-",
           "recipient_name": "ALLIANCE FOR ENERGY INNOVATION, LLC",
-          "amount": 11311227063.57,
+          "amount": 11316434233.28,
           "award_type": "contract",
           "award_type_label": "Unknown",
           "awarding_agency": "Department of Energy",
@@ -7514,7 +7514,7 @@
           "award_id": "DESC0012704",
           "generated_internal_id": "CONT_AWD_DESC0012704_8900_-NONE-_-NONE-",
           "recipient_name": "BROOKHAVEN SCIENCE ASSOCIATES LLC",
-          "amount": 8803419756.39,
+          "amount": 8811941633.28,
           "award_type": "contract",
           "award_type_label": "Unknown",
           "awarding_agency": "Department of Energy",
@@ -7540,7 +7540,7 @@
           "award_id": "DENA0003624",
           "generated_internal_id": "CONT_AWD_DENA0003624_8900_-NONE-_-NONE-",
           "recipient_name": "MISSION SUPPORT & TEST SERVICES LLC",
-          "amount": 7933559692.74,
+          "amount": 7953671773.86,
           "award_type": "contract",
           "award_type_label": "Unknown",
           "awarding_agency": "Department of Energy",
@@ -7615,10 +7615,10 @@
           "source_url": null
         }
       ],
-      "contracts_obligated": 625873123843.2799,
+      "contracts_obligated": 626600177734.0199,
       "grants_obligated": 0,
-      "total_awards_obligated": 625873123843.2799,
-      "last_updated": "2026-11-23T22:05:14.014Z",
+      "total_awards_obligated": 626600177734.0199,
+      "last_updated": "2026-11-30T23:28:21.489Z",
       "source": "usaspending.gov"
     },
     "department-of-education": {
@@ -8206,7 +8206,7 @@
       "contracts_obligated": 1505648979.22,
       "grants_obligated": 43794739080.51999,
       "total_awards_obligated": 45300388059.73999,
-      "last_updated": "2026-11-23T22:05:14.810Z",
+      "last_updated": "2026-11-30T23:28:22.974Z",
       "source": "usaspending.gov"
     },
     "department-of-veterans-affairs": {
@@ -8224,17 +8224,17 @@
         },
         {
           "fiscal_year": 2025,
-          "total_obligations": 81441021214.62,
+          "total_obligations": 81441030486.24,
           "total_outlays": 0,
           "total_budget_authority": 0,
           "yoy_change_pct": 17.87
         },
         {
           "fiscal_year": 2026,
-          "total_obligations": 93470395864.43,
+          "total_obligations": 93482582487.37,
           "total_outlays": 0,
           "total_budget_authority": 0,
-          "yoy_change_pct": 14.77
+          "yoy_change_pct": 14.79
         }
       ],
       "program_funding_changes": [
@@ -8422,7 +8422,7 @@
           "award_id": "36C10A20F0309",
           "generated_internal_id": "CONT_AWD_36C10A20F0309_3600_GS00Q17NSD3000_4732",
           "recipient_name": "AT&T ENTERPRISES, LLC",
-          "amount": 1632320470.79,
+          "amount": 1629917214.79,
           "award_type": "contract",
           "award_type_label": "Unknown",
           "awarding_agency": "Department of Veterans Affairs",
@@ -8783,10 +8783,10 @@
           "source_url": null
         }
       ],
-      "contracts_obligated": 38160669524.43999,
+      "contracts_obligated": 38158266268.43999,
       "grants_obligated": 0,
-      "total_awards_obligated": 38160669524.43999,
-      "last_updated": "2026-11-23T22:05:16.022Z",
+      "total_awards_obligated": 38158266268.43999,
+      "last_updated": "2026-11-30T23:28:23.803Z",
       "source": "usaspending.gov"
     },
     "department-of-housing-and-urban-development": {
@@ -9374,7 +9374,7 @@
       "contracts_obligated": 1678819451.32,
       "grants_obligated": 17312049917.83,
       "total_awards_obligated": 18990869369.15,
-      "last_updated": "2026-11-23T22:05:16.663Z",
+      "last_updated": "2026-11-30T23:28:24.482Z",
       "source": "usaspending.gov"
     }
   },
