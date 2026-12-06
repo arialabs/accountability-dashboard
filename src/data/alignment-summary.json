@@ -992,6 +992,14 @@
     "methodology": "say-vs-do-v3"
   },
   {
+    "bioguide_id": "Y000067",
+    "name": "Rudy Yakym",
+    "alignment_score": 98,
+    "votes_analyzed": 67,
+    "confidence": "high",
+    "methodology": "say-vs-do-v3"
+  },
+  {
     "bioguide_id": "G000559",
     "name": "John Garamendi",
     "alignment_score": 98,
@@ -1092,14 +1100,6 @@
     "name": "Kevin Mullin",
     "alignment_score": 97,
     "votes_analyzed": 100,
-    "confidence": "high",
-    "methodology": "say-vs-do-v3"
-  },
-  {
-    "bioguide_id": "Y000067",
-    "name": "Rudy Yakym",
-    "alignment_score": 97,
-    "votes_analyzed": 67,
     "confidence": "high",
     "methodology": "say-vs-do-v3"
   },
@@ -1368,14 +1368,6 @@
     "methodology": "say-vs-do-v3"
   },
   {
-    "bioguide_id": "L000601",
-    "name": "Greg Landsman",
-    "alignment_score": 94,
-    "votes_analyzed": 13,
-    "confidence": "medium",
-    "methodology": "say-vs-do-v3"
-  },
-  {
     "bioguide_id": "H001090",
     "name": "Josh Harder",
     "alignment_score": 94,
@@ -1424,10 +1416,10 @@
     "methodology": "say-vs-do-v3"
   },
   {
-    "bioguide_id": "J000309",
-    "name": "Jonathan Jackson",
+    "bioguide_id": "L000601",
+    "name": "Greg Landsman",
     "alignment_score": 93,
-    "votes_analyzed": 12,
+    "votes_analyzed": 13,
     "confidence": "medium",
     "methodology": "say-vs-do-v3"
   },
@@ -1469,6 +1461,14 @@
     "alignment_score": 92,
     "votes_analyzed": 486,
     "confidence": "high",
+    "methodology": "say-vs-do-v3"
+  },
+  {
+    "bioguide_id": "J000309",
+    "name": "Jonathan Jackson",
+    "alignment_score": 92,
+    "votes_analyzed": 12,
+    "confidence": "medium",
     "methodology": "say-vs-do-v3"
   },
   {
@@ -1696,19 +1696,19 @@
     "methodology": "say-vs-do-v3"
   },
   {
-    "bioguide_id": "B001303",
-    "name": "Lisa Blunt Rochester",
-    "alignment_score": 84,
-    "votes_analyzed": 466,
-    "confidence": "high",
-    "methodology": "say-vs-do-v3"
-  },
-  {
     "bioguide_id": "R000619",
     "name": "Michael Rulli",
     "alignment_score": 83,
     "votes_analyzed": 9,
     "confidence": "low",
+    "methodology": "say-vs-do-v3"
+  },
+  {
+    "bioguide_id": "B001303",
+    "name": "Lisa Blunt Rochester",
+    "alignment_score": 83,
+    "votes_analyzed": 466,
+    "confidence": "high",
     "methodology": "say-vs-do-v3"
   },
   {
@@ -1840,10 +1840,10 @@
     "methodology": "say-vs-do-v3"
   },
   {
-    "bioguide_id": "K000383",
-    "name": "Angus King",
+    "bioguide_id": "K000401",
+    "name": "Kevin Kiley",
     "alignment_score": 77,
-    "votes_analyzed": 491,
+    "votes_analyzed": 20,
     "confidence": "high",
     "methodology": "say-vs-do-v3"
   },
@@ -1864,6 +1864,14 @@
     "methodology": "say-vs-do-v3"
   },
   {
+    "bioguide_id": "K000383",
+    "name": "Angus King",
+    "alignment_score": 76,
+    "votes_analyzed": 491,
+    "confidence": "high",
+    "methodology": "say-vs-do-v3"
+  },
+  {
     "bioguide_id": "A000371",
     "name": "Pete Aguilar",
     "alignment_score": 76,
@@ -1876,14 +1884,6 @@
     "name": "Donald Norcross",
     "alignment_score": 76,
     "votes_analyzed": 161,
-    "confidence": "high",
-    "methodology": "say-vs-do-v3"
-  },
-  {
-    "bioguide_id": "K000401",
-    "name": "Kevin Kiley",
-    "alignment_score": 75,
-    "votes_analyzed": 20,
     "confidence": "high",
     "methodology": "say-vs-do-v3"
   },
