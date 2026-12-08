@@ -1,11 +1,11 @@
 {
-  "last_attempt_at": "2026-12-07T23:49:23.704Z",
-  "last_success_at": "2026-12-07T23:49:30.121Z",
+  "last_attempt_at": "2026-12-08T21:56:49.268Z",
+  "last_success_at": "2026-12-08T21:56:55.249Z",
   "status": "ok",
   "lookback_days": 7,
-  "total_roll_calls_fetched": 13,
-  "total_roll_calls_stored": 136,
-  "total_member_votes_stored": 15922,
+  "total_roll_calls_fetched": 15,
+  "total_roll_calls_stored": 140,
+  "total_member_votes_stored": 16322,
   "deduped_member_votes": 0,
   "errors": []
 }
