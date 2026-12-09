@@ -1,8 +1,21 @@
 {
-  "total": 294,
+  "total": 295,
   "source": "Federal Register API",
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-09",
   "orders": [
+    {
+      "document_number": "2026-25042",
+      "eo_number": "14440",
+      "title": "Renaming Geographic Features in the State of California To Preserve the Legacy of American Icon John Wayne",
+      "signing_date": "2026-12-04",
+      "abstract": "",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/09/2026-25042/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john",
+      "agencies": [
+        "Executive Office of the President"
+      ],
+      "topics": [],
+      "category": "Other"
+    },
     {
       "document_number": "2026-24114",
       "eo_number": "14439",
